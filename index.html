@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Brumelame</title>
+<meta name="claude:search" content="Brumelame est un jeu de rôle original en français, jouable au clavier, à la souris ou au doigt. On explore quatre îles, on livre des lettres et on mène des combats au tour par tour avec ligne de temps, timbres et oblitérations. Style illustré, coloré, façon conte maritime. RPG, JRPG, aventure.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Nunito:wght@600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="game">
+  <canvas id="cv" tabindex="0" aria-label="Scène du jeu"></canvas>
+
+  <section id="title" class="layer">
+    <div class="brand"><h1>Brumelame</h1><p>La brume efface les noms. Il reste trois lettres à livrer.</p></div>
+    <div class="menu" id="titleMenu"></div>
+  </section>
+
+  <div id="hud" hidden>
+    <button id="goal" title="Objectif en cours"><i></i><span></span></button>
+    <div class="tools"><button id="bSnd" aria-label="Couper ou remettre le son">Son</button><button id="bMenu">Sac</button></div>
+    <div id="party"></div>
+    <button id="act" hidden></button>
+  </div>
+
+  <div id="banner" aria-live="polite"></div>
+  <div id="toast" role="status"></div>
+
+  <section id="battle" hidden>
+    <ol id="line" aria-label="Ordre des tours"></ol>
+    <div id="bname"></div>
+    <div id="tags"></div>
+    <div id="panel"><div id="heroes"></div><div id="cmd"></div></div>
+  </section>
+
+  <section id="dialog" hidden><canvas id="face" width="220" height="220"></canvas><div><b id="who"></b><p id="say"></p></div><span>Suite</span></section>
+  <section id="modal" class="layer" hidden><div class="sheet" role="dialog" aria-modal="true"><header><h2></h2><button id="close">Fermer</button></header><nav></nav><div class="body"></div></div></section>
+</main>
+<script src="js/data.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/world.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/art.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
